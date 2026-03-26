@@ -1,0 +1,83 @@
+﻿.\mvnw : WARNING: A 
+restricted method in 
+java.lang.System has been 
+called
+At line:1 char:1
++ .\mvnw clean compile > 
+err.txt 2>&1; Get-Content 
+err.txt -Encoding Un ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (WARNING  
+  : A rest...has been call   
+ ed:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+WARNING: 
+java.lang.System::load has 
+been called by org.fusesource
+.jansi.internal.JansiLoader 
+in an unnamed module (file:/C
+:/Users/BALAJI%20S/.m2/wrappe
+r/dists/apache-maven-3.9.6-bi
+n/3311e1d4/apache-maven-3.9.6
+/lib/jansi-2.4.0.jar)
+WARNING: Use --enable-native-
+access=ALL-UNNAMED to avoid 
+a warning for callers in 
+this module
+WARNING: Restricted methods 
+will be blocked in a future 
+release unless native access 
+is enabled
+
+WARNING: A terminally 
+deprecated method in 
+sun.misc.Unsafe has been 
+called
+WARNING: sun.misc.Unsafe::obj
+ectFieldOffset has been 
+called by com.google.common.u
+til.concurrent.AbstractFuture
+$UnsafeAtomicHelper (file:/C:
+/Users/BALAJI%20S/.m2/wrapper
+/dists/apache-maven-3.9.6-bin
+/3311e1d4/apache-maven-3.9.6/
+lib/guava-32.0.1-jre.jar)
+WARNING: Please consider 
+reporting this to the 
+maintainers of class com.goog
+le.common.util.concurrent.Abs
+tractFuture$UnsafeAtomicHelpe
+r
+WARNING: sun.misc.Unsafe::obj
+ectFieldOffset will be 
+removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.engine:feature-execution-engine >-----------------
+[INFO] Building Feature Execution Engine 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ feature-execution-engine ---
+[INFO] Deleting C:\Users\BALAJI S\OneDrive\New folder\Hackathon\java-engine\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ feature-execution-engine ---
+[INFO] skip non existing resourceDirectory C:\Users\BALAJI S\OneDrive\New folder\Hackathon\java-engine\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.12.1:compile (default-compile) @ feature-execution-engine ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 12 source files with javac [debug target 17] to target\classes
+[WARNING] location of system modules is not set in conjunction with -source 17
+  not setting the location of system modules may lead to class files that cannot run on JDK 17
+    --release 17 is recommended instead of -source 17 -target 17 because it sets the location of system modules automatically
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.533 s
+[INFO] Finished at: 2026-03-13T05:49:18+05:30
+[INFO] ------------------------------------------------------------------------

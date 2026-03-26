@@ -1,0 +1,1334 @@
+﻿javac : C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:9: 
+error: package io.micrometer.
+core.instrument does not 
+exist
+At line:1 char:1
++ javac -cp "src" -d out 
+(Get-ChildItem -Path 
+src\main\java -Filter *.j ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (C:\User  
+  s\BALAJI... does not exi   
+ st:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+import io.micrometer.core.ins
+trument.MeterRegistry;
+                             
+       ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:10: 
+error: package 
+io.opentelemetry.api.trace 
+does not exist
+import io.opentelemetry.api.t
+race.Span;
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:11: 
+error: package 
+io.opentelemetry.context 
+does not exist
+import io.opentelemetry.conte
+xt.Scope;
+                             
+  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:12: 
+error: package org.slf4j 
+does not exist
+import org.slf4j.Logger;
+                ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:13: 
+error: package org.slf4j 
+does not exist
+import 
+org.slf4j.LoggerFactory;
+                ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:39: 
+error: cannot find symbol
+    private static final 
+Logger log = LoggerFactory.ge
+tLogger(InstrumentedExecution
+Engine.class);
+                         ^
+  symbol:   class Logger
+  location: class 
+InstrumentedExecutionEngine
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:3:
+ error: package io.micrometer
+.core.instrument does not 
+exist
+import io.micrometer.core.ins
+trument.Counter;
+                             
+       ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:4:
+ error: package io.micrometer
+.core.instrument does not 
+exist
+import io.micrometer.core.ins
+trument.MeterRegistry;
+                             
+       ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:5:
+ error: package io.micrometer
+.core.instrument does not 
+exist
+import io.micrometer.core.ins
+trument.Timer;
+                             
+       ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:6:
+ error: package 
+io.opentelemetry.api.common 
+does not exist
+import io.opentelemetry.api.c
+ommon.AttributeKey;
+                             
+     ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:7:
+ error: package 
+io.opentelemetry.api.common 
+does not exist
+import io.opentelemetry.api.c
+ommon.Attributes;
+                             
+     ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:8:
+ error: package 
+io.opentelemetry.api.trace 
+does not exist
+import io.opentelemetry.api.t
+race.Span;
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:9:
+ error: package 
+io.opentelemetry.api.trace 
+does not exist
+import io.opentelemetry.api.t
+race.SpanContext;
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:10
+: error: package 
+io.opentelemetry.api.trace 
+does not exist
+import io.opentelemetry.api.t
+race.SpanKind;
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:11
+: error: package 
+io.opentelemetry.api.trace 
+does not exist
+import io.opentelemetry.api.t
+race.StatusCode;
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:12
+: error: package 
+io.opentelemetry.api.trace 
+does not exist
+import io.opentelemetry.api.t
+race.Tracer;
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:13
+: error: package 
+io.opentelemetry.context 
+does not exist
+import io.opentelemetry.conte
+xt.Context;
+                             
+  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:14
+: error: package 
+io.opentelemetry.context 
+does not exist
+import io.opentelemetry.conte
+xt.Scope;
+                             
+  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:15
+: error: package org.slf4j 
+does not exist
+import org.slf4j.Logger;
+                ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:16
+: error: package org.slf4j 
+does not exist
+import 
+org.slf4j.LoggerFactory;
+                ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:46: 
+error: cannot find symbol
+    private final 
+MeterRegistry 
+metricsRegistry;
+                  ^
+  symbol:   class 
+MeterRegistry
+  location: class 
+InstrumentedExecutionEngine
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:52: 
+error: cannot find symbol
+                             
+          MeterRegistry 
+metricsRegistry) {
+                             
+          ^
+  symbol:   class 
+MeterRegistry
+  location: class 
+InstrumentedExecutionEngine
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:192:
+ error: cannot find symbol
+                             
+               Span 
+parentSpan) {
+                             
+               ^
+  symbol:   class Span
+  location: class 
+InstrumentedExecutionEngine
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:48
+: error: cannot find symbol
+    private static final 
+Logger log = LoggerFactory.ge
+tLogger(ObservableFeatureExec
+utor.class);
+                         ^
+  symbol:   class Logger
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:51
+: error: cannot find symbol
+    static final 
+AttributeKey<String> 
+ATTR_FEATURE_ID     = Attribu
+teKey.stringKey("feature.id")
+;
+                 ^
+  symbol:   class 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:52
+: error: cannot find symbol
+    static final 
+AttributeKey<String> 
+ATTR_EXEC_STATUS     = Attrib
+uteKey.stringKey("execution.s
+tatus");
+                 ^
+  symbol:   class 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:53
+: error: cannot find symbol
+    static final 
+AttributeKey<Boolean> 
+ATTR_CACHE_HIT      = Attribu
+teKey.booleanKey("feature.cac
+he_hit");
+                 ^
+  symbol:   class 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:54
+: error: cannot find symbol
+    static final 
+AttributeKey<Long>    
+ATTR_ELAPSED_MS     = Attribu
+teKey.longKey("feature.elapse
+d_ms");
+                 ^
+  symbol:   class 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:55
+: error: cannot find symbol
+    static final 
+AttributeKey<Long>    
+ATTR_LAYER          = Attribu
+teKey.longKey("feature.layer"
+);
+                 ^
+  symbol:   class 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:57
+: error: cannot find symbol
+    private final 
+MeterRegistry 
+metricsRegistry;
+                  ^
+  symbol:   class 
+MeterRegistry
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:58
+: error: cannot find symbol
+    private final Tracer 
+tracer;
+                  ^
+  symbol:   class Tracer
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:65
+: error: cannot find symbol
+    private final 
+Map<String, SpanContext> 
+spanRegistry = new 
+ConcurrentHashMap<>();
+                             
+ ^
+  symbol:   class SpanContext
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:67
+: error: cannot find symbol
+    public ObservableFeatureE
+xecutor(MeterRegistry 
+metricsRegistry, Tracer 
+tracer) {
+                             
+        ^
+  symbol:   class 
+MeterRegistry
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:67
+: error: cannot find symbol
+    public ObservableFeatureE
+xecutor(MeterRegistry 
+metricsRegistry, Tracer 
+tracer) {
+                             
+                             
+          ^
+  symbol:   class Tracer
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:12
+6: error: cannot find symbol
+            Span parentSpan,
+            ^
+  symbol:   class Span
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:22
+6: error: cannot find symbol
+    public Span 
+startRootSpan(List<String> 
+modelIds) {
+           ^
+  symbol:   class Span
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:24
+4: error: cannot find symbol
+    public Map<String, 
+SpanContext> 
+getSpanRegistry() {
+                       ^
+  symbol:   class SpanContext
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:3: 
+error: package 
+io.opentelemetry.sdk.common 
+does not exist
+import io.opentelemetry.sdk.c
+ommon.CompletableResultCode;
+                             
+     ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:4: 
+error: package io.opentelemet
+ry.sdk.trace.data does not 
+exist
+import io.opentelemetry.sdk.t
+race.data.SpanData;
+                             
+         ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:5: 
+error: package io.opentelemet
+ry.sdk.trace.export does not 
+exist
+import io.opentelemetry.sdk.t
+race.export.SpanExporter;
+                             
+           ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:6: 
+error: package org.slf4j 
+does not exist
+import org.slf4j.Logger;
+                ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:7: 
+error: package org.slf4j 
+does not exist
+import 
+org.slf4j.LoggerFactory;
+                ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:22: 
+error: cannot find symbol
+public class 
+LoggingSpanExporter 
+implements SpanExporter {
+                             
+               ^
+  symbol: class SpanExporter
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:24: 
+error: cannot find symbol
+    private static final 
+Logger log = LoggerFactory.ge
+tLogger(LoggingSpanExporter.c
+lass);
+                         ^
+  symbol:   class Logger
+  location: class 
+LoggingSpanExporter
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:33: 
+error: cannot find symbol
+    public 
+CompletableResultCode 
+export(Collection<SpanData> 
+spans) {
+                             
+                      ^
+  symbol:   class SpanData
+  location: class 
+LoggingSpanExporter
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:33: 
+error: cannot find symbol
+    public 
+CompletableResultCode 
+export(Collection<SpanData> 
+spans) {
+           ^
+  symbol:   class 
+CompletableResultCode
+  location: class 
+LoggingSpanExporter
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:64: 
+error: cannot find symbol
+    public 
+CompletableResultCode 
+flush() {
+           ^
+  symbol:   class 
+CompletableResultCode
+  location: class 
+LoggingSpanExporter
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:69: 
+error: cannot find symbol
+    public 
+CompletableResultCode 
+shutdown() {
+           ^
+  symbol:   class 
+CompletableResultCode
+  location: class 
+LoggingSpanExporter
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:3: 
+error: package io.micrometer.
+core.instrument does not 
+exist
+import io.micrometer.core.ins
+trument.MeterRegistry;
+                             
+       ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:4: 
+error: package io.micrometer.
+core.instrument.binder.jvm 
+does not exist
+import io.micrometer.core.ins
+trument.binder.jvm.ExecutorSe
+rviceMetrics;
+                             
+                  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:5: 
+error: package io.micrometer.
+core.instrument.binder.jvm 
+does not exist
+import io.micrometer.core.ins
+trument.binder.jvm.JvmGcMetri
+cs;
+                             
+                  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:6: 
+error: package io.micrometer.
+core.instrument.binder.jvm 
+does not exist
+import io.micrometer.core.ins
+trument.binder.jvm.JvmMemoryM
+etrics;
+                             
+                  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:7: 
+error: package io.micrometer.
+core.instrument.binder.jvm 
+does not exist
+import io.micrometer.core.ins
+trument.binder.jvm.JvmThreadM
+etrics;
+                             
+                  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:8: 
+error: package io.micrometer.
+core.instrument.binder.system
+ does not exist
+import io.micrometer.core.ins
+trument.binder.system.Process
+orMetrics;
+                             
+                     ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:9: 
+error: package 
+io.micrometer.prometheus 
+does not exist
+import io.micrometer.promethe
+us.PrometheusConfig;
+                             
+  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:10: 
+error: package 
+io.micrometer.prometheus 
+does not exist
+import io.micrometer.promethe
+us.PrometheusMeterRegistry;
+                             
+  ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:11: 
+error: package 
+io.opentelemetry.api does 
+not exist
+import io.opentelemetry.api.O
+penTelemetry;
+                           ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:12: 
+error: package 
+io.opentelemetry.api.trace 
+does not exist
+import io.opentelemetry.api.t
+race.Tracer;
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:13: 
+error: package 
+io.opentelemetry.sdk does 
+not exist
+import io.opentelemetry.sdk.O
+penTelemetrySdk;
+                           ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:14: 
+error: package 
+io.opentelemetry.sdk.trace 
+does not exist
+import io.opentelemetry.sdk.t
+race.SdkTracerProvider;
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:15: 
+error: package io.opentelemet
+ry.sdk.trace.export does not 
+exist
+import io.opentelemetry.sdk.t
+race.export.BatchSpanProcesso
+r;
+                             
+           ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:16: 
+error: package io.opentelemet
+ry.sdk.trace.export does not 
+exist
+import io.opentelemetry.sdk.t
+race.export.SimpleSpanProcess
+or;
+                             
+           ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:17: 
+error: package io.opentelemet
+ry.sdk.trace.export does not 
+exist
+import io.opentelemetry.sdk.t
+race.export.SpanExporter;
+                             
+           ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:18: 
+error: package io.opentelemet
+ry.sdk.trace.samplers does 
+not exist
+import io.opentelemetry.sdk.t
+race.samplers.Sampler;
+                             
+             ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:19: 
+error: package org.slf4j 
+does not exist
+import org.slf4j.Logger;
+                ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:20: 
+error: package org.slf4j 
+does not exist
+import 
+org.slf4j.LoggerFactory;
+                ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:44: 
+error: cannot find symbol
+    private static final 
+Logger log = LoggerFactory.ge
+tLogger(ObservabilityConfig.c
+lass);
+                         ^
+  symbol:   class Logger
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:49: 
+error: cannot find symbol
+    private final 
+PrometheusMeterRegistry 
+metricsRegistry;
+                  ^
+  symbol:   class 
+PrometheusMeterRegistry
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:50: 
+error: cannot find symbol
+    private final 
+OpenTelemetry openTelemetry;
+                  ^
+  symbol:   class 
+OpenTelemetry
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:51: 
+error: cannot find symbol
+    private final Tracer 
+tracer;
+                  ^
+  symbol:   class Tracer
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:66: 
+error: cannot find symbol
+    public MeterRegistry 
+registry() {
+           ^
+  symbol:   class 
+MeterRegistry
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:71: 
+error: cannot find symbol
+    public 
+PrometheusMeterRegistry 
+prometheusRegistry() {
+           ^
+  symbol:   class 
+PrometheusMeterRegistry
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:76: 
+error: cannot find symbol
+    public Tracer tracer() {
+           ^
+  symbol:   class Tracer
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:101: 
+error: cannot find symbol
+    private 
+PrometheusMeterRegistry 
+buildMicrometerRegistry() {
+            ^
+  symbol:   class 
+PrometheusMeterRegistry
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvabilityConfig.java:124: 
+error: cannot find symbol
+    private OpenTelemetry 
+buildOpenTelemetry() {
+            ^
+  symbol:   class 
+OpenTelemetry
+  location: class 
+ObservabilityConfig
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:39: 
+error: cannot find symbol
+    private static final 
+Logger log = LoggerFactory.ge
+tLogger(InstrumentedExecution
+Engine.class);
+                             
+         ^
+  symbol:   variable 
+LoggerFactory
+  location: class 
+InstrumentedExecutionEngine
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:78: 
+error: cannot find symbol
+        Span rootSpan = obser
+vableExecutor.startRootSpan(m
+odelIds);
+        ^
+  symbol:   class Span
+  location: class 
+InstrumentedExecutionEngine
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:80: 
+error: cannot find symbol
+        try (Scope rootScope 
+= rootSpan.makeCurrent()) {
+             ^
+  symbol:   class Scope
+  location: class 
+InstrumentedExecutionEngine
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\execution\Instrume
+ntedExecutionEngine.java:100:
+ error: package io.micrometer
+.core.instrument.binder.jvm 
+does not exist
+                    ? io.micr
+ometer.core.instrument.binder
+.jvm.ExecutorServiceMetrics
+                             
+                             
+    ^
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:48
+: error: cannot find symbol
+    private static final 
+Logger log = LoggerFactory.ge
+tLogger(ObservableFeatureExec
+utor.class);
+                             
+         ^
+  symbol:   variable 
+LoggerFactory
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:51
+: error: cannot find symbol
+    static final 
+AttributeKey<String> 
+ATTR_FEATURE_ID     = Attribu
+teKey.stringKey("feature.id")
+;
+                             
+                             
+  ^
+  symbol:   variable 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:52
+: error: cannot find symbol
+    static final 
+AttributeKey<String> 
+ATTR_EXEC_STATUS     = Attrib
+uteKey.stringKey("execution.s
+tatus");
+                             
+                             
+   ^
+  symbol:   variable 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:53
+: error: cannot find symbol
+    static final 
+AttributeKey<Boolean> 
+ATTR_CACHE_HIT      = Attribu
+teKey.booleanKey("feature.cac
+he_hit");
+                             
+                             
+   ^
+  symbol:   variable 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:54
+: error: cannot find symbol
+    static final 
+AttributeKey<Long>    
+ATTR_ELAPSED_MS     = Attribu
+teKey.longKey("feature.elapse
+d_ms");
+                             
+                             
+   ^
+  symbol:   variable 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:55
+: error: cannot find symbol
+    static final 
+AttributeKey<Long>    
+ATTR_LAYER          = Attribu
+teKey.longKey("feature.layer"
+);
+                             
+                             
+   ^
+  symbol:   variable 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:82
+: error: cannot find symbol
+        Timer planTimer = met
+ricsRegistry.timer("engine.pl
+anning.duration");
+        ^
+  symbol:   class Timer
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:13
+0: error: cannot find symbol
+        Counter cacheCounter 
+= metricsRegistry.counter(
+        ^
+  symbol:   class Counter
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:14
+6: error: cannot find symbol
+                .setSpanKind(
+SpanKind.INTERNAL)
+                             
+^
+  symbol:   variable SpanKind
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:15
+6: error: cannot find symbol
+            SpanContext 
+depCtx = 
+spanRegistry.get(depId);
+            ^
+  symbol:   class SpanContext
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:15
+9: error: cannot find symbol
+                        Attri
+butes.of(AttributeKey.stringK
+ey("dependency.id"), depId));
+                        ^
+  symbol:   variable 
+Attributes
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:15
+9: error: cannot find symbol
+                        Attri
+butes.of(AttributeKey.stringK
+ey("dependency.id"), depId));
+                             
+         ^
+  symbol:   variable 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:16
+5: error: cannot find symbol
+            spanBuilder.setPa
+rent(Context.current().with(p
+arentSpan));
+                             
+     ^
+  symbol:   variable Context
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:16
+8: error: cannot find symbol
+        Span span = 
+spanBuilder.startSpan();
+        ^
+  symbol:   class Span
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:17
+1: error: cannot find symbol
+        Timer execTimer = 
+metricsRegistry.timer(
+        ^
+  symbol:   class Timer
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:17
+6: error: cannot find symbol
+        try (Scope scope = 
+span.makeCurrent()) {
+             ^
+  symbol:   class Scope
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:18
+6: error: cannot find symbol
+            span.setStatus(St
+atusCode.OK);
+                           ^
+  symbol:   variable 
+StatusCode
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:19
+8: error: cannot find symbol
+            span.setStatus(St
+atusCode.ERROR, 
+e.getMessage());
+                           ^
+  symbol:   variable 
+StatusCode
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:22
+8: error: cannot find symbol
+                
+.setSpanKind(SpanKind.SERVER)
+                             
+^
+  symbol:   variable SpanKind
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Obse
+rvableFeatureExecutor.java:22
+9: error: cannot find symbol
+                .setAttribute
+(AttributeKey.stringArrayKey(
+"model.ids"), modelIds)
+                             
+ ^
+  symbol:   variable 
+AttributeKey
+  location: class 
+ObservableFeatureExecutor
+C:\Users\BALAJI 
+S\OneDrive\New folder\Hackath
+on\java-engine\src\main\java\
+com\engine\observability\Logg
+ingSpanExporter.java:24: 
+error: cannot find symbol
+    private static final 
+Logger log = LoggerFactory.ge
+tLogger(LoggingSpanExporter.c
+lass);
+                             
+         ^
+  symbol:   variable 
+LoggerFactory
+  location: class 
+LoggingSpanExporter
+100 errors
+only showing the first 100 
+errors, of 125 total; use 
+-Xmaxerrs if you would like 
+to see more

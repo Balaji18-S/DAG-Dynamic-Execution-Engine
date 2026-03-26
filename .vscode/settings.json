@@ -1,0 +1,8 @@
+{
+  "python.analysis.extraPaths": [
+    "."
+  ],
+  "java.project.importOnFirstTimeStartup": "automatic",
+  "java.jdt.ls.java.home": null,
+  "java.import.maven.enabled": true
+}

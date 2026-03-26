@@ -1,0 +1,4 @@
+asyncio
+redis>=5.0.0          # Optional: for RedisGlobalCache in production
+opentelemetry-api     # Optional: for observability/tracing
+opentelemetry-sdk     # Optional: for observability/tracing
